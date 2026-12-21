@@ -35,7 +35,7 @@ All four share one body and one face. Only the color changes.
 
 ## License and credit
 
-Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, change, and sell what you make, **as long as you keep the credit "Made by. HYEJIN"** and say what you changed. See [`LICENSE`](LICENSE).
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, change, and sell what you make, **as long as you keep the credit "Made by. HYEJIN"** and say what you changed. See [`LICENSE`](LICENSE) for the full text and [`NOTICE`](NOTICE) for the credit terms.
 
 The images were generated with AI image tools and edited by the author. See the disclosure in `DESIGN.public.md`.
 
