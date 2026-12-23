@@ -15,8 +15,10 @@ A text prompt alone can never reproduce these characters — image models redraw
 them differently every time. Identical results come from reusing the original
 asset files in this repository **byte for byte**:
 
-- `assets/room.webp` — the room scene with all characters baked in
-- `assets/crew/*.webp` — the nine crew thumbnails
+- `assets/room-empty.webp` — the empty room (scene background layer)
+- `assets/poses/*.webp` — master-shape pose characters, recolored per member
+- `assets/room.webp` — the reference scene, for overlay verification
+- `assets/crew/*.webp` — the reference crew thumbnails
 
 Never regenerate, redraw, recolor, or crop them. If the asset files are
 missing, stop and ask for them instead of drawing substitutes. The
@@ -28,7 +30,9 @@ you have the exact files.
 | File | What it is |
 |---|---|
 | [`DESIGN.public.md`](DESIGN.public.md) | The canonical build spec: fixed coordinates, color tokens, typography, components, motion, and a copy-paste implementation prompt. The "고정 규격 (Canonical build spec)" section wins over every other description. |
-| `assets/room.webp` | The canonical room scene (2048×1152), characters included. |
+| `assets/room-empty.webp` | The empty room background layer (2048×1152). |
+| `assets/poses/` | Pose characters (desk / stand / point × palette colors). |
+| `assets/room.webp` | The reference scene with characters, for verification. |
 | `assets/crew/` | Crew thumbnails for the reference crew. Not a size limit: new members reuse the master shape with a new color. |
 | [`index.html`](index.html) | A working reference screen (single file, no build step). Open it in a browser. |
 

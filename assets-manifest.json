@@ -1,0 +1,142 @@
+[
+  {
+    "file": "poses/pose-desk-amber.webp",
+    "sha256": "611bbdd00a9e341f8355b7b7d2585fec5eb02d15f4b596f3b81496f5853a7569",
+    "bytes": 21146
+  },
+  {
+    "file": "poses/pose-desk-cobalt.webp",
+    "sha256": "42a27fb616c812b3f9b1ee618858565abac3a3b689fb40fdc9c5acf04850767c",
+    "bytes": 18080
+  },
+  {
+    "file": "poses/pose-desk-cream.webp",
+    "sha256": "f3bfa11af98a67fc22d4e21a0e2d975d813d0dac3efad2dec310562afb8927bf",
+    "bytes": 19072
+  },
+  {
+    "file": "poses/pose-desk-darkgray.webp",
+    "sha256": "6c7e996fd9989e63e8fdbaac5adb185178f27f3cc9fdbb30511c2b2c9dd93f64",
+    "bytes": 14396
+  },
+  {
+    "file": "poses/pose-desk-green.webp",
+    "sha256": "0faa7ffcd0abb455696fa4d65555545a0bf684121f350f6e93f02726c7085b47",
+    "bytes": 20498
+  },
+  {
+    "file": "poses/pose-desk-lavender.webp",
+    "sha256": "141fbb9c91775e62c3f99b79b62b17a99853f89ecb499082e2aab60744b8f29e",
+    "bytes": 19646
+  },
+  {
+    "file": "poses/pose-desk-pink.webp",
+    "sha256": "4653f7f6eb4aa0923073626bb8fd490f4a17fe813aa447a82431bf4c442559ab",
+    "bytes": 20736
+  },
+  {
+    "file": "poses/pose-desk-terracotta.webp",
+    "sha256": "ccd1baac56854b0b3b0f758071f9797b8a996468b67ceefaed509e1e70967019",
+    "bytes": 21046
+  },
+  {
+    "file": "poses/pose-desk.webp",
+    "sha256": "9828ce31e0740d73c86090e7e3d612a35e040aef1de350dcb9d80aacb6d8de16",
+    "bytes": 23412
+  },
+  {
+    "file": "poses/pose-point-amber.webp",
+    "sha256": "eaf7603269ed4c466edd8f6b612e848b580f723ec622a46a223c8e1051b205f8",
+    "bytes": 14274
+  },
+  {
+    "file": "poses/pose-point-cobalt.webp",
+    "sha256": "7987553e3df61ef192159f234689c9ec17f57906c5344a5bbd36e8a5ae85948f",
+    "bytes": 11870
+  },
+  {
+    "file": "poses/pose-point-cream.webp",
+    "sha256": "08b66bd6c5a860e8e2e49380ce7bbd808f076dd75a6326e11974b057b3ab4bd5",
+    "bytes": 12814
+  },
+  {
+    "file": "poses/pose-point-darkgray.webp",
+    "sha256": "e281b2ce41868fff574c90b271177fbe4f7f0f48ea980fd9239e51cbdc2a02f0",
+    "bytes": 8826
+  },
+  {
+    "file": "poses/pose-point-green.webp",
+    "sha256": "577e0b38c73d0795ca9b54214b06f2f5960fc956418bee0b6ad2d7b54225a842",
+    "bytes": 12834
+  },
+  {
+    "file": "poses/pose-point-lavender.webp",
+    "sha256": "0d62121e83853b4c15ec037aa9da70b0214a721935d0f77411109857a8ce2b25",
+    "bytes": 12702
+  },
+  {
+    "file": "poses/pose-point-pink.webp",
+    "sha256": "8d15a0cf3757e864ed2d64382117cba4cf70f17d79f0205f46c6322d84fcb39d",
+    "bytes": 13178
+  },
+  {
+    "file": "poses/pose-point-terracotta.webp",
+    "sha256": "5279c47a39c33cdba2bb4aeda34e3c453c4b2b97f6f5221b60a2d319282ad1d0",
+    "bytes": 13262
+  },
+  {
+    "file": "poses/pose-point.webp",
+    "sha256": "2af321e82bfdc6196f2cc4b21ec52cce6972fe04a8aff696acc2cc9ba3c087a1",
+    "bytes": 14316
+  },
+  {
+    "file": "poses/pose-stand-amber.webp",
+    "sha256": "9dc4a74b9e1f76a30f8e1320611e397294bbdf2241ec70ed46170f488a45cb48",
+    "bytes": 9970
+  },
+  {
+    "file": "poses/pose-stand-cobalt.webp",
+    "sha256": "bdaf63be7a90c552de55689bcde2fd515690ff06f4189393d05e774fafe24c39",
+    "bytes": 8806
+  },
+  {
+    "file": "poses/pose-stand-cream.webp",
+    "sha256": "f97c8a52d97559c89e4e6adb0be513a6164f5b5e6cd7c605bc9b1fa4cd740ebf",
+    "bytes": 9358
+  },
+  {
+    "file": "poses/pose-stand-darkgray.webp",
+    "sha256": "c21f58ff826a2045b361920d4420254ab172d81df587e8b41b6838318a0235b0",
+    "bytes": 6548
+  },
+  {
+    "file": "poses/pose-stand-green.webp",
+    "sha256": "dc1d9941e018e1d69a269f6b82c6619f555f55578714579b6a0931602bfaaa49",
+    "bytes": 8886
+  },
+  {
+    "file": "poses/pose-stand-lavender.webp",
+    "sha256": "e2336a808e0c084e47d362cbe2d71ff6ccd8a1a7c6ca0a3bad58673fdb81bb18",
+    "bytes": 8700
+  },
+  {
+    "file": "poses/pose-stand-pink.webp",
+    "sha256": "0ed230cfa35f9aa55b01b12d44f8c0b9e012516693b62544736ef6e43daaf278",
+    "bytes": 8952
+  },
+  {
+    "file": "poses/pose-stand-terracotta.webp",
+    "sha256": "90f9af9e990ce703e6e05aa539938a58028bbbb30c5bdad90add264b8f4521e9",
+    "bytes": 9422
+  },
+  {
+    "file": "poses/pose-stand.webp",
+    "sha256": "9518b05adb6d83ec4930a1b7bd3e3272041f513c82caa99c4581fbb867dd42f6",
+    "bytes": 10680
+  },
+  {
+    "file": "room-empty.webp",
+    "sha256": "24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4",
+    "bytes": 175832
+  }
+]

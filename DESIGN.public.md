@@ -13,7 +13,7 @@
 
 | | |
 |---|---|
-| Version | 1.2 (2026-12-23: flexible crew size, file attachment, staff nicknames) |
+| Version | 1.3 (2026-12-23: empty-room asset, character layer, flexible crew size) |
 | Format | Design tokens + component rules (plain text, tool-agnostic) |
 | License | CC BY 4.0, attribution to **Made by. HYEJIN** required (see [License](#license)) |
 
@@ -234,13 +234,13 @@ the assets, not from describing them better.
    regenerated scene is a different design, however close it looks. Never
    hand out this md file alone; it travels with the `assets/` folder.
 
-Known limitation, stated plainly: the reference room image has its
-characters baked in, so the *scene* shows the reference crew. Crew size is
-flexible in the data model, name tags, colors, slots, and crew list; making
-the baked scene itself gain or lose visible characters requires an
-empty-room background asset, which does not exist yet. Until it does, invited
-members map onto the reference slots in order, and members beyond the slots
-stand as recolored master-shape characters at the overflow slots.
+The scene is two layers: `assets/room-empty.webp` (the room with no
+characters) plus one character layer per staff member, using the pose
+assets in `assets/poses/` recolored to the member's palette color. That is
+what makes the visible crew size flexible. `assets/room.webp` remains the
+reference scene for overlay verification. Layer characters use the front
+pose assets, so they face the viewer where the reference scene shows backs
+or sides; that is the accepted trade-off of the layer structure.
 
 ---
 
@@ -325,11 +325,12 @@ The font (Inter) is licensed separately under the SIL Open Font License.
    줄어듭니다. 직원수를 코드·문구·칩 숫자에 고정하지 마세요. 색상은
    §2 팔레트 순서로, 자리는 §5 슬롯 순서로 배정합니다.
 6. 완성 후 아래 §9 체크리스트로 원본 스크린샷과 대조해 검증합니다.
-7. **알려진 한계**: 룸 이미지는 캐릭터가 박힌 장면이라 보이는 캐릭터 수는
-   기준 장면 그대로입니다. 직원수 유동성은 데이터·말풍선·색·슬롯·목록에
-   적용되고, 슬롯을 넘는 직원은 오버플로 슬롯에 색상 교체한 마스터 셰입
-   캐릭터로 세웁니다. 장면 자체가 인원에 따라 바뀌려면 캐릭터 없는 빈 룸
-   배경 에셋이 필요하며, 아직 없습니다.
+7. **장면은 두 레이어입니다.** 캐릭터 없는 빈 룸 `assets/room-empty.webp`
+   위에 직원별 캐릭터 레이어(`assets/poses/` 포즈 에셋을 팔레트 색상으로
+   교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
+   대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 정면 포즈라
+   기준 장면의 뒷모습·옆모습과 방향이 다를 수 있으며, 이는 레이어
+   구조의 확정 트레이드오프입니다.
 
 ### 1. 에셋 (바이트 동일 재사용, SHA-256으로 검증)
 
@@ -345,6 +346,35 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | `assets/crew/higgsfield.webp` | 276×317 | `a69c028c580026e3828b68994a495388265ee8207f0d1c0925e9e55ba675f5df` |
 | `assets/crew/figma.webp` | 192×317 | `63ad87fa46d1cd40288f5b55085607ecd85f2453216b0bb84f32a65c79e4772b` |
 | `assets/crew/notion.webp` | 260×315 | `910cc93f542293364314dcb473f995a9e042ca443b794f23b9e210e429904ac1` |
+| `assets/room-empty.webp` | 2048×1152 | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
+| `assets/poses/pose-desk-amber.webp` | 21146 bytes | `611bbdd00a9e341f8355b7b7d2585fec5eb02d15f4b596f3b81496f5853a7569` |
+| `assets/poses/pose-desk-cobalt.webp` | 18080 bytes | `42a27fb616c812b3f9b1ee618858565abac3a3b689fb40fdc9c5acf04850767c` |
+| `assets/poses/pose-desk-cream.webp` | 19072 bytes | `f3bfa11af98a67fc22d4e21a0e2d975d813d0dac3efad2dec310562afb8927bf` |
+| `assets/poses/pose-desk-darkgray.webp` | 14396 bytes | `6c7e996fd9989e63e8fdbaac5adb185178f27f3cc9fdbb30511c2b2c9dd93f64` |
+| `assets/poses/pose-desk-green.webp` | 20498 bytes | `0faa7ffcd0abb455696fa4d65555545a0bf684121f350f6e93f02726c7085b47` |
+| `assets/poses/pose-desk-lavender.webp` | 19646 bytes | `141fbb9c91775e62c3f99b79b62b17a99853f89ecb499082e2aab60744b8f29e` |
+| `assets/poses/pose-desk-pink.webp` | 20736 bytes | `4653f7f6eb4aa0923073626bb8fd490f4a17fe813aa447a82431bf4c442559ab` |
+| `assets/poses/pose-desk-terracotta.webp` | 21046 bytes | `ccd1baac56854b0b3b0f758071f9797b8a996468b67ceefaed509e1e70967019` |
+| `assets/poses/pose-desk.webp` | 23412 bytes | `9828ce31e0740d73c86090e7e3d612a35e040aef1de350dcb9d80aacb6d8de16` |
+| `assets/poses/pose-point-amber.webp` | 14274 bytes | `eaf7603269ed4c466edd8f6b612e848b580f723ec622a46a223c8e1051b205f8` |
+| `assets/poses/pose-point-cobalt.webp` | 11870 bytes | `7987553e3df61ef192159f234689c9ec17f57906c5344a5bbd36e8a5ae85948f` |
+| `assets/poses/pose-point-cream.webp` | 12814 bytes | `08b66bd6c5a860e8e2e49380ce7bbd808f076dd75a6326e11974b057b3ab4bd5` |
+| `assets/poses/pose-point-darkgray.webp` | 8826 bytes | `e281b2ce41868fff574c90b271177fbe4f7f0f48ea980fd9239e51cbdc2a02f0` |
+| `assets/poses/pose-point-green.webp` | 12834 bytes | `577e0b38c73d0795ca9b54214b06f2f5960fc956418bee0b6ad2d7b54225a842` |
+| `assets/poses/pose-point-lavender.webp` | 12702 bytes | `0d62121e83853b4c15ec037aa9da70b0214a721935d0f77411109857a8ce2b25` |
+| `assets/poses/pose-point-pink.webp` | 13178 bytes | `8d15a0cf3757e864ed2d64382117cba4cf70f17d79f0205f46c6322d84fcb39d` |
+| `assets/poses/pose-point-terracotta.webp` | 13262 bytes | `5279c47a39c33cdba2bb4aeda34e3c453c4b2b97f6f5221b60a2d319282ad1d0` |
+| `assets/poses/pose-point.webp` | 14316 bytes | `2af321e82bfdc6196f2cc4b21ec52cce6972fe04a8aff696acc2cc9ba3c087a1` |
+| `assets/poses/pose-stand-amber.webp` | 9970 bytes | `9dc4a74b9e1f76a30f8e1320611e397294bbdf2241ec70ed46170f488a45cb48` |
+| `assets/poses/pose-stand-cobalt.webp` | 8806 bytes | `bdaf63be7a90c552de55689bcde2fd515690ff06f4189393d05e774fafe24c39` |
+| `assets/poses/pose-stand-cream.webp` | 9358 bytes | `f97c8a52d97559c89e4e6adb0be513a6164f5b5e6cd7c605bc9b1fa4cd740ebf` |
+| `assets/poses/pose-stand-darkgray.webp` | 6548 bytes | `c21f58ff826a2045b361920d4420254ab172d81df587e8b41b6838318a0235b0` |
+| `assets/poses/pose-stand-green.webp` | 8886 bytes | `dc1d9941e018e1d69a269f6b82c6619f555f55578714579b6a0931602bfaaa49` |
+| `assets/poses/pose-stand-lavender.webp` | 8700 bytes | `e2336a808e0c084e47d362cbe2d71ff6ccd8a1a7c6ca0a3bad58673fdb81bb18` |
+| `assets/poses/pose-stand-pink.webp` | 8952 bytes | `0ed230cfa35f9aa55b01b12d44f8c0b9e012516693b62544736ef6e43daaf278` |
+| `assets/poses/pose-stand-terracotta.webp` | 9422 bytes | `90f9af9e990ce703e6e05aa539938a58028bbbb30c5bdad90add264b8f4521e9` |
+| `assets/poses/pose-stand.webp` | 10680 bytes | `9518b05adb6d83ec4930a1b7bd3e3272041f513c82caa99c4581fbb867dd42f6` |
+| `assets/room-empty.webp` | 175832 bytes | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 
 - `room.webp`는 캐릭터가 이미 박힌 원본 3D 장면입니다. 캐릭터를 분리하거나
   스프라이트로 만들지 않습니다.
@@ -472,9 +502,12 @@ html, body { background: var(--bg); }
 | 노셔니 | 51 | 63.5 | 0 |
 
 슬롯 배정은 위 표 순서(혜진 제외)대로 초대 순서에 맞춰 합니다. 표의 슬롯을
-넘는 직원은 오버플로 슬롯을 씁니다: x% 18·32·46·60·74, y% 74 행을 먼저
-채우고 다음은 y% 84 행, dx 0. 오버플로 직원은 색상 교체한 마스터 셰입
-캐릭터 에셋을 그 위치에 세우고 말풍선은 같은 규칙으로 답니다.
+넘는 직원은 오버플로 슬롯을 씁니다. 아래 좌표는 1·4·8·12명 렌더링으로
+겹침을 검증한 최종값입니다(x%, 바닥 기준 y%, 캐릭터 너비 %, 말풍선 lift px).
+1행: (20,69,5.5,18) (33,73,5.8,0) (44,79,6.0,18) (62,78,6.1,0) (74,74,5.9,18)
+2행: (26,81,6.3,0) (40,84,6.5,18) (54,86,6.7,0) (68,84,6.5,18) (80,81,6.3,0)
+오버플로 직원은 색상 교체한 마스터 셰입 캐릭터 에셋을 그 위치에 세우고
+말풍선은 같은 규칙으로 답니다. 13명을 넘는 배치는 아직 검증되지 않았습니다.
 
 ### 6. 헤더·타이틀·입력창 (문구까지 고정)
 
