@@ -2,36 +2,73 @@
 
 **Made by. HYEJIN**
 
-A calm, warm workspace design: one isometric room, four soft mascots, one prompt box.
-This repository is a free, public design system you can hand to any design or coding tool.
+A calm, warm AI office: one isometric room, as many AI crew members as you
+invite (plus the owner), floating name tags, and one prompt box. This repository is a free,
+public design system you can hand to any design or coding tool — and it is
+built so that **everyone who builds from it gets the identical design**.
 
 ![Crew room preview](assets/room.webp)
+
+## The one rule that makes it identical
+
+A text prompt alone can never reproduce these characters — image models redraw
+them differently every time. Identical results come from reusing the original
+asset files in this repository **byte for byte**:
+
+- `assets/room.webp` — the room scene with all characters baked in
+- `assets/crew/*.webp` — the nine crew thumbnails
+
+Never regenerate, redraw, recolor, or crop them. If the asset files are
+missing, stop and ask for them instead of drawing substitutes. The
+`DESIGN.public.md` spec lists a SHA-256 for every asset so you can verify
+you have the exact files.
 
 ## What is inside
 
 | File | What it is |
 |---|---|
-| [`DESIGN.public.md`](DESIGN.public.md) | The design system as plain text: color tokens, typography, spacing, components, motion, interaction. Give this file to your design tool first. |
+| [`DESIGN.public.md`](DESIGN.public.md) | The canonical build spec: fixed coordinates, color tokens, typography, components, motion, and a copy-paste implementation prompt. The "고정 규격 (Canonical build spec)" section wins over every other description. |
+| `assets/room.webp` | The canonical room scene (2048×1152), characters included. |
+| `assets/crew/` | Crew thumbnails for the reference crew. Not a size limit: new members reuse the master shape with a new color. |
 | [`index.html`](index.html) | A working reference screen (single file, no build step). Open it in a browser. |
-| `assets/` | The room image and the four face thumbnails. |
-| `characters/` | The base character, the four recolored faces, and two optional animations. |
 
 ## How to use
 
-1. Download or clone this repository.
-2. Give `DESIGN.public.md` to your design or AI tool. It is written so a tool can apply it directly.
-3. Optional: open `index.html` to see the reference implementation.
+1. Download or clone this **whole repository** — the spec and the assets are
+   one set. Giving a tool only `DESIGN.public.md` is not enough.
+2. Give your design or AI tool `DESIGN.public.md` **together with** the
+   `assets/` folder, and paste the implementation prompt from the spec
+   (section 7).
+3. When it is done, run the verification checklist at the end of the spec and
+   overlay a screenshot on the reference. "Similar" is a failed build.
 
 ## The crew
 
-All four share one body and one face. Only the color changes.
+Crew size is flexible: invite as many AIs as you want, and each one becomes
+a staff member with a character, a name tag, and a crew-list entry. The
+table below is the reference example, not a fixed roster.
 
-| Name | Station | Color |
-|---|---|---|
-| Sage | Plan | `#10A37F` |
-| Mochi | Review | `#4285F4` |
-| Butter | Build | `#FFB000` |
-| Clay | Vault | `#D97757` |
+All characters share **one master shape** — matte clay/felt, tiny dot eyes,
+short stubby arms and feet. Only the body color changes. Adding a member
+means assigning one new color to the same shape, never drawing a new shape.
+Each user can also set a nickname per staff member; the nickname shows on the
+name tag, and the original name stays in the popover. Nicknames never change
+the design.
+
+| Name tag | Body color |
+|---|---|
+| 똑또기 \| Muse | Cobalt `#2D5BC1` |
+| 클로디 \| Claude | Terracotta `#CB7045` |
+| 젬미니 \| Gemini | Amber `#E2A93B` |
+| 피쿠리 \| Pickle | Green `#5FB58A` |
+| 지피티 \| GPT | Lavender `#B0A8D8` |
+| 힉필이 \| Higgsfield | Pink `#E57BA5` |
+| 피그 \| Figma | Green |
+| 노셔니 \| Notion | Dark gray `#3B3B45` |
+| 혜진 \| BYHJ | Cream `#E3D5BE` |
+
+The `+` button in the prompt box is **file attachment** (images, video,
+documents), not staff selection.
 
 ## License and credit
 
