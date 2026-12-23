@@ -16,7 +16,7 @@ them differently every time. Identical results come from reusing the original
 asset files in this repository **byte for byte**:
 
 - `assets/room-empty.webp` — the empty room (scene background layer)
-- `assets/master-shape.webp` + `assets/crew-*.webp` — one master shape, recolored per member
+- `assets/poses/*.webp` — original-scene pose sprites, luminance-preserving recolor
 - `assets/room.webp` — the reference scene, for overlay verification
 - `assets/crew/*.webp` — the reference crew thumbnails
 
@@ -31,7 +31,7 @@ you have the exact files.
 |---|---|
 | [`DESIGN.public.md`](DESIGN.public.md) | The canonical build spec: fixed coordinates, color tokens, typography, components, motion, and a copy-paste implementation prompt. The "고정 규격 (Canonical build spec)" section wins over every other description. |
 | `assets/room-empty.webp` | The empty room background layer (2048×1152). |
-| `assets/master-shape.webp`, `assets/crew-*.webp` | One egg master shape for everyone; only the body color changes. |
+| `assets/poses/` | Pose sprites (desk back/side, pointing, standing, sofa) with body masks; recolor keeps felt texture and shading. |
 | `assets/room.webp` | The reference scene with characters, for verification. |
 | `assets/crew/` | Crew thumbnails for the reference crew. Not a size limit: new members reuse the master shape with a new color. |
 | [`index.html`](index.html) | A working reference screen (single file, no build step). Open it in a browser. |

@@ -326,8 +326,7 @@ The font (Inter) is licensed separately under the SIL Open Font License.
    §2 팔레트 순서로, 자리는 §5 슬롯 순서로 배정합니다.
 6. 완성 후 아래 §9 체크리스트로 원본 스크린샷과 대조해 검증합니다.
 7. **장면은 두 레이어입니다.** 캐릭터 없는 빈 룸 `assets/room-empty.webp`
-   위에 직원별 캐릭터 레이어(`assets/` 마스터 셰입 에셋을 팔레트 색상으로
-   교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
+   위에 직원별 캐릭터 레이어(`assets/` 포즈 스프라이트를 휘도 보존 재색상으로 교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
    대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 정면 포즈라
    기준 장면의 뒷모습·옆모습과 방향이 다를 수 있으며, 이는 레이어
    구조의 확정 트레이드오프입니다.
@@ -347,24 +346,27 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | `assets/crew/figma.webp` | 192×317 | `63ad87fa46d1cd40288f5b55085607ecd85f2453216b0bb84f32a65c79e4772b` |
 | `assets/crew/notion.webp` | 260×315 | `910cc93f542293364314dcb473f995a9e042ca443b794f23b9e210e429904ac1` |
 | `assets/room-empty.webp` | 2048×1152 | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
-| `assets/crew-clodi.webp` | — | `cddd645cb9a62d92aa1af55d918d8706dc87010eb5fcb7425d7d279f6267fd83` |
-| `assets/crew-figma.webp` | — | `78e6a1d6777fc03ee4e4a2a4cf1672b3186861ba2c7346cd66ca2852bf24cf8b` |
-| `assets/crew-higgsfield.webp` | — | `73fb41375be43820efb64123775bac4848085422cd5a4305973190ea2976267c` |
-| `assets/crew-hyejin.webp` | — | `60a1774cd4628c14ef6c8eb417c2bb9ff48a070916a5539a9e5ab3278f42ea7a` |
-| `assets/crew-jemini.webp` | — | `1df376c25ef01ab962ecba092a8c9e6c75d9833a702b04e5e4ec0f496ee25345` |
-| `assets/crew-jipiti.webp` | — | `c334b6fdb92910ebaff76a42567144f11119357865ad8bd628e1a89f72c3532e` |
-| `assets/crew-notion.webp` | — | `f370c2260867c7b9dadbee8500bbc0d3c3d15a59eef2b5a733e5fb223400773d` |
-| `assets/crew-pikuri.webp` | — | `78e6a1d6777fc03ee4e4a2a4cf1672b3186861ba2c7346cd66ca2852bf24cf8b` |
-| `assets/crew-ttottogi.webp` | — | `9d4cb02b4f50d823cd0543b62e7bc7bafc868ee6894deb8f50de86ee3641d7d2` |
-| `assets/master-shape.webp` | — | `9518b05adb6d83ec4930a1b7bd3e3272041f513c82caa99c4581fbb867dd42f6` |
-| `assets/palette-tint-1-7fa6e8.webp` | — | `df9c0c1436159e2498e4444a4e5b3e848000f0343681821d60ba45abe75550a7` |
-| `assets/palette-tint-2-e3a37f.webp` | — | `de75da2088278196deece28d5d58562d47ad6dad083ac0243bf8d198cb5b0620` |
-| `assets/palette-tint-3-f2cd7e.webp` | — | `b83348b45846fa59dc2a7b5c8fb62bf94b1f9ebd1b00136fd006615374322d9e` |
-| `assets/palette-tint-4-9ad3b5.webp` | — | `a2d10b0201baa6df4986f114cd9024c2ecaebc76bcfd82f8a35f51200bd03c29` |
-| `assets/palette-tint-5-d2cbea.webp` | — | `0009a639fa6b0275df4d7e95aafa7f5d45712e6af39cb17be3064b19afca10ae` |
-| `assets/palette-tint-6-f2aecb.webp` | — | `66efb172ad8409c8755aa7a0d39d5bb481b027b1d8ae763a078d74b4950bda6e` |
-| `assets/palette-tint-7-777784.webp` | — | `14779d055a67cdbfb4fd1b208d050954662b2d9426a39ae84e7370c7d5d63614` |
-| `assets/palette-tint-8-f1e6d2.webp` | — | `dc380a7d8e0a638602dac49bba8bd670b293a17ac56ea48b0cbfd00ea88ff0fc` |
+| `assets/poses/poses/desk-lavender.webp` | — | `230993eda3437c1d3188e586a097cad5b2142a0474a032d9b12f4fc75e50be25` |
+| `assets/poses/poses/desk-grey-mask.webp` | — | `29c6cace0e1eddc3a6099b00832120f1096c79d1f966067a2c94e676289d1525` |
+| `assets/poses/poses/sofa-mask.webp` | — | `353c9de43a7ac31808df33d955d91e28f3b1b90ee04281d632135968cea94c6e` |
+| `assets/poses/poses/desk-yellow-mask.webp` | — | `4cc352fb514bbba9fe6baedf06b7e74002614ec9c500880ec7a2cac88dccdb3e` |
+| `assets/poses/poses/desk-lavender-mask.webp` | — | `594422094f36de7205e4a2bc4108da7250e95bb305fa8b5338924dc2812a2c86` |
+| `assets/poses/poses/desk-pink-mask.webp` | — | `64793d4704be151b16209289d3348ba188c25fa24076633a17f95b7bff75dc37` |
+| `assets/poses/poses/point-board-mask.webp` | — | `68a089751b742318e79dd522a2bb387f3326c5e9c2f226ca509b2c7f40387335` |
+| `assets/poses/poses/meta.json` | — | `7a5073a6fdfc8f9aa75427ec83dc71e17114626fe7d585d154316f24e0fb2b84` |
+| `assets/poses/poses/stand-bookshelf.webp` | — | `7ff98c370419cc57d35d233b1ce468094c94669238a6ccc97830bb95c472d719` |
+| `assets/poses/poses/desk-yellow.webp` | — | `8ed970f7fea50d2278a3eaaae9cc34a3cc579972e110327524a685dbc66c39d2` |
+| `assets/poses/poses/desk-mint-mask.webp` | — | `9dc3ce57b5598dcacd6bc9b0cd135836a2e5df8e0597a4ca8d1226072667227c` |
+| `assets/poses/poses/stand-bookshelf-mask.webp` | — | `9e3355d147b16049f039e4dddcf26d96dce6db7265e1090707266267138203be` |
+| `assets/poses/poses/desk-grey.webp` | — | `ab2bb54a9091cd88af7b9096d6c5d575b0b5c65ca45d304d6750aaf967153407` |
+| `assets/poses/poses/point-whiteboard-mask.webp` | — | `cdf25ae1f154bcd6edd3880958a6cf46070f0498c6fd57f9a0697f54cb7998bc` |
+| `assets/poses/poses/desk-pink.webp` | — | `cf804576bb14a904d37d0b171e64b44f573c71f3a53f8f692e07c9eef9f62e8c` |
+| `assets/poses/poses/desk-mint.webp` | — | `d0f5d27bc168179d19fdca4f9f74d32ba90bba93a188d3a3292012a27f4c85b7` |
+| `assets/poses/poses/desk-blue-mask.webp` | — | `d1da4912f184d6414b044cef9103e819391863b3c7d29f8d953c0aa575afe6ab` |
+| `assets/poses/poses/point-whiteboard.webp` | — | `d3022ad525344fdaf4c60c6c51c311e1383148a4dc125c9f92a58aa5a73b31f7` |
+| `assets/poses/poses/sofa.webp` | — | `d952a42f58f76b0d88750b298c13cdc2b873474ccec0a4700f0a22a9f8b66942` |
+| `assets/poses/poses/point-board.webp` | — | `dc1785743cccdd90cac0027b57ce276a5b2283be95917033bc0a667f51b3591b` |
+| `assets/poses/poses/desk-blue.webp` | — | `ecb3c433b14ec0754b00ad2393fb4e4ae49e3d6531ac08268fd380690ed6f652` |
 | `assets/room-empty.webp` | — | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 | `assets/room-empty.webp` | 175832 bytes | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 
@@ -389,7 +391,9 @@ The font (Inter) is licensed separately under the SIL Open Font License.
   접지 그림자. 기준 장면에는 직원 예시 8명 + 혜진(대표) + 책장 옆 크림
   캐릭터(라벨 없음)가 들어 있습니다. 이 구성은 예시이며 직원수는 사용자가
   초대한 AI 수만큼 유동적입니다. 아래 표는 슬롯 배정 순서와 색상 예시입니다. 몸통색은 원본 장면 색이
-  기준이며, 링 색상과 다를 수 있습니다. 캐릭터 레이어에는 몸통색을 씁니다.
+  기준이며, 링 색상과 다를 수 있습니다. 캐릭터 레이어에는 몸통색을 씁니다. 포즈는 슬롯별 원본 자세(책상 앉기
+  뒷모습·옆모습, 가리키기, 서기, 소파 앉기)를 따르고, 재색상은 휘도를
+  유지해 펠트 질감·음영을 살립니다. 정면 단색 캐릭터로 바꾸지 마세요.
 
 | 슬롯 순서 예시 직원 | 말풍선 표기 | 몸통색(원본 장면 기준) / 링 색상 | 셰입·위치 (이미지 안) |
 |---|---|---|---|
