@@ -59,7 +59,7 @@ Each user can also set a nickname per staff member; the nickname shows on the
 name tag, and the original name stays in the popover. Nicknames never change
 the design.
 
-| Name tag | Body color |
+| Name tag | Body color (original scene) |
 |---|---|
 | 똑또기 \| Muse | Cobalt `#2D5BC1` |
 | 클로디 \| Claude | Terracotta `#CB7045` |
@@ -70,6 +70,10 @@ the design.
 | 피그 \| Figma | Green |
 | 노셔니 \| Notion | Dark gray `#3B3B45` |
 | 혜진 \| BYHJ | Cream `#E3D5BE` |
+
+Body colors follow the original scene. A few members have a different
+ring color (젬미니 purple, 지피티 teal, 피그 orange); the ring is UI accent
+only and never replaces the body color.
 
 The `+` button in the prompt box is **file attachment** (images, video,
 documents), not staff selection.
