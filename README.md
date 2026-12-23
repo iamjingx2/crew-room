@@ -61,15 +61,15 @@ the design.
 
 | Name tag | Body color (original scene) |
 |---|---|
-| 똑또기 \| Muse | #3161A6 `#2D5BC1` |
-| 클로디 \| Claude | #B56645 `#CB7045` |
-| 젬미니 \| Gemini | #E9C372 `#E2A93B` |
-| 피쿠리 \| Pickle | #8AB090 `#5FB58A` |
-| 지피티 \| GPT | #B09BBC `#B0A8D8` |
-| 힉필이 \| Higgsfield | #CB8F90 `#E57BA5` |
-| 피그 \| Figma | #8AB090 |
-| 노셔니 \| Notion | Dark gray `#3B3B45` |
-| 혜진 \| BYHJ | #D1BCA5 `#E3D5BE` |
+| 똑또기 \| Muse | `#3161A6` |
+| 클로디 \| Claude | `#B56645` |
+| 젬미니 \| Gemini | `#E9C372` |
+| 피쿠리 \| Pickle | `#8AB090` |
+| 지피티 \| GPT | `#B09BBC` |
+| 힉필이 \| Higgsfield | `#CB8F90` |
+| 피그 \| Figma | `#788E6A` |
+| 노셔니 \| Notion | `#96877A` |
+| 혜진 \| BYHJ | `#D1BCA5` |
 
 Body colors follow the original scene. A few members have a different
 ring color (젬미니 purple, 지피티 teal, 피그 orange); the ring is UI accent

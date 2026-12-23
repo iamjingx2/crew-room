@@ -13,7 +13,7 @@
 
 | | |
 |---|---|
-| Version | 1.3 (2026-12-23: empty-room asset, character layer, flexible crew size) |
+| Version | 1.4 (2026-12-23: measured pastel colors, slot poses, corrected asset paths) |
 | Format | Design tokens + component rules (plain text, tool-agnostic) |
 | License | CC BY 4.0, attribution to **Made by. HYEJIN** required (see [License](#license)) |
 
@@ -52,9 +52,10 @@ mouths or noses, no accessories.
   the base character (keep the eyes and highlights unchanged), never by
   regenerating the character with an image model.
 - Assign body colors in this fixed palette order, skipping colors already in
-  use: cobalt `#3161A6`, terracotta `#B56645`, amber `#E9C372`, green
-  `#8AB090`, lavender `#B09BBC`, pink `#CB8F90`, dark gray `#96877A`,
-  cream `#D1BCA5`, then repeat the palette with a lighter tint of each.
+  use: cobalt `#3161A6`, terracotta `#B56645`, amber `#E9C372`, mint
+  `#8AB090`, lavender `#B09BBC`, pink `#CB8F90`, green `#788E6A`,
+  gray-brown `#96877A`, then repeat the palette with a lighter tint of each.
+  Cream `#D1BCA5` is the owner character's color, not a staff palette color.
 - Each member gets a station slot. Slots are filled in the fixed order of
   the coordinate table in the canonical spec (§5); members beyond the table
   use the overflow slots defined there.
@@ -327,9 +328,9 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 6. 완성 후 아래 §9 체크리스트로 원본 스크린샷과 대조해 검증합니다.
 7. **장면은 두 레이어입니다.** 캐릭터 없는 빈 룸 `assets/room-empty.webp`
    위에 직원별 캐릭터 레이어(`assets/` 포즈 스프라이트를 휘도 보존 재색상으로 교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
-   대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 정면 포즈라
-   기준 장면의 뒷모습·옆모습과 방향이 다를 수 있으며, 이는 레이어
-   구조의 확정 트레이드오프입니다.
+   대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 슬롯별 원본
+   자세(책상 앉기 뒷모습·옆모습, 가리키기, 서기, 소파 앉기)를 그대로
+   쓰며, 정면 포즈로 바꾸지 않습니다.
 
 ### 1. 에셋 (바이트 동일 재사용, SHA-256으로 검증)
 
@@ -345,40 +346,38 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | `assets/crew/higgsfield.webp` | 276×317 | `a69c028c580026e3828b68994a495388265ee8207f0d1c0925e9e55ba675f5df` |
 | `assets/crew/figma.webp` | 192×317 | `63ad87fa46d1cd40288f5b55085607ecd85f2453216b0bb84f32a65c79e4772b` |
 | `assets/crew/notion.webp` | 260×315 | `910cc93f542293364314dcb473f995a9e042ca443b794f23b9e210e429904ac1` |
-| `assets/room-empty.webp` | 2048×1152 | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
-| `assets/poses/poses/desk-yellow-mask.webp` | — | `0b2c5ece2210b0e9a2882c823e3238cf31d26e52a4fec020473be5fd4e881dfc` |
-| `assets/poses/poses/stand-bookshelf.webp` | — | `2b4598a8488bebd490adad57dbc8fadc668041941e388aa6c323a0a851628d7b` |
-| `assets/poses/poses/point-whiteboard-rim.webp` | — | `2c406594c7f889b74fc3910926b27be6aff1eb4f8c1ca4ba817b545f31c13391` |
-| `assets/poses/poses/desk-blue.webp` | — | `3244f00c6b0108a9b13e10b4fdf0b771a3899b8053cfe4ff4d298a80768d215b` |
-| `assets/poses/poses/desk-mint.webp` | — | `4b6cfd7003db658e1a28894b3dedb78b207e5ff40e9ab824c78c02e014401ec6` |
-| `assets/poses/poses/desk-grey.webp` | — | `4f43231189042a10c0c5b7f085f7b57d7a78917a5a0d64df144771fe9eb9c209` |
-| `assets/poses/poses/point-whiteboard-mask.webp` | — | `546f9de587ef4fa6d8a612f288dc8be95146506d612583d6f2744c2e6f0c1c3f` |
-| `assets/poses/poses/desk-lavender-mask.webp` | — | `55e3b3050fe0076fbb35e269c985a9d732aa3ead99c4ecf1cc5ba15f843a1431` |
-| `assets/poses/poses/desk-pink.webp` | — | `5a7e93fdcd672c3c962bfba6e133f34e5491140aec11ae6b9b43eaabd71aaa65` |
-| `assets/poses/poses/desk-pink-rim.webp` | — | `78d5f12d457f5697fcdf0794edb847fc2c9b73ff2fdada12bcf679945c8af9d9` |
-| `assets/poses/poses/point-whiteboard.webp` | — | `7d24fe72f4466214c63b7392f1f5f03232da6ec4ea7423f4637c85ce71f96dd8` |
-| `assets/poses/poses/desk-yellow-rim.webp` | — | `820e6c363fcf16e303d5758497fbdef776d885857d3b5977f39e9cda71a5ed9b` |
-| `assets/poses/poses/stand-bookshelf-rim.webp` | — | `823a1140e74a48783f43d3eae0828405036a0123b041c595d5e1bedc7ac7d4e6` |
-| `assets/poses/poses/sofa.webp` | — | `8f51c257f31008dbc68254ecc63a787b7c604a2780397be11fa052ed9a5955d0` |
-| `assets/poses/poses/desk-grey-rim.webp` | — | `9a448a18fb5d467e69450e43a59851474cdb4d5ab76c7b2b8202bfbec0f408a5` |
-| `assets/poses/poses/point-board-mask.webp` | — | `aa5bf36a1f15933840145345ee9b380ee0f5f771dbc2e53a2351627cd6bd6745` |
-| `assets/poses/poses/desk-pink-mask.webp` | — | `ac0398cfe27ded5bfa1aba58493aabeb82720e0e2161c134958821b34f8db41b` |
-| `assets/poses/poses/desk-blue-rim.webp` | — | `aeba48232cc28c870202d13bf6531a74496d6be3bf456215cebaf6275b7d0328` |
-| `assets/poses/poses/point-board.webp` | — | `b469bf113123ced118adb02a6c4662dd78fb4946234be179b7e3b5d383d70d69` |
-| `assets/poses/poses/stand-bookshelf-mask.webp` | — | `b4a2e3cb1c378f19ac335b034d16ac2b019316f4c14ae20a6b562b4e7bb693a8` |
-| `assets/poses/poses/desk-yellow.webp` | — | `bea75ea82e3f995c4ca0c1ce38a9b47a8a9b27c1c7b15a97e3b62c49b9c4af56` |
-| `assets/poses/poses/desk-mint-mask.webp` | — | `c1ea55a0ff6321dac5419c504d6cddcc5a80d062453563b1f851735efc43a4be` |
-| `assets/poses/poses/meta.json` | — | `c5558fc5434533f7e24129389976ae12751fb9a0800163a5ad33c581cac8b0d5` |
-| `assets/poses/poses/sofa-mask.webp` | — | `c55a6e20378802460a29478c68ddf51abd6342b2340cfb3805d48531d87b9d8a` |
-| `assets/poses/poses/desk-grey-mask.webp` | — | `d2bbadda8810366d1d07930f1d01d1ca807adc38c8130919a981a5d22208aad1` |
-| `assets/poses/poses/sofa-rim.webp` | — | `d59711cbda87590c4e98c59eecee9b902f8331b3251a15e878195f6f8f38dad6` |
-| `assets/poses/poses/desk-lavender-rim.webp` | — | `d5b816889855608255a87339d1a5a2b04169aeb5254324f6450b4e644ee80b6f` |
-| `assets/poses/poses/point-board-rim.webp` | — | `d603aedcc7f7e8e34bcbcd305e06be19ca032a41ebfd5bd404a32b0112b593aa` |
-| `assets/poses/poses/desk-blue-mask.webp` | — | `eb3488a3a477c26e23c1fd700fe8ac7e2fdd014a64e5c6c7a8189112ac98abb2` |
-| `assets/poses/poses/desk-mint-rim.webp` | — | `efdb3ddfe799a2f6981a13825b51bc13679f78c1dae317fc279857ece0447d11` |
-| `assets/poses/poses/desk-lavender.webp` | — | `f1b6901b5dd8ad7b637ec7d0dcb91939f9571b5faaf8241b6020913419e5d17a` |
-| `assets/room-empty.webp` | — | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
-| `assets/room-empty.webp` | 175832 bytes | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
+| `assets/room-empty.webp` | 2048×1152, 778342 bytes | `92dbbacfc3cda1ccc3fe0ec968e8bee94834904a67f938ad59e4aa6d5ad11f85` |
+| `assets/poses/desk-yellow-mask.webp` | — | `0b2c5ece2210b0e9a2882c823e3238cf31d26e52a4fec020473be5fd4e881dfc` |
+| `assets/poses/stand-bookshelf.webp` | — | `2b4598a8488bebd490adad57dbc8fadc668041941e388aa6c323a0a851628d7b` |
+| `assets/poses/point-whiteboard-rim.webp` | — | `2c406594c7f889b74fc3910926b27be6aff1eb4f8c1ca4ba817b545f31c13391` |
+| `assets/poses/desk-blue.webp` | — | `3244f00c6b0108a9b13e10b4fdf0b771a3899b8053cfe4ff4d298a80768d215b` |
+| `assets/poses/desk-mint.webp` | — | `4b6cfd7003db658e1a28894b3dedb78b207e5ff40e9ab824c78c02e014401ec6` |
+| `assets/poses/desk-grey.webp` | — | `4f43231189042a10c0c5b7f085f7b57d7a78917a5a0d64df144771fe9eb9c209` |
+| `assets/poses/point-whiteboard-mask.webp` | — | `546f9de587ef4fa6d8a612f288dc8be95146506d612583d6f2744c2e6f0c1c3f` |
+| `assets/poses/desk-lavender-mask.webp` | — | `55e3b3050fe0076fbb35e269c985a9d732aa3ead99c4ecf1cc5ba15f843a1431` |
+| `assets/poses/desk-pink.webp` | — | `5a7e93fdcd672c3c962bfba6e133f34e5491140aec11ae6b9b43eaabd71aaa65` |
+| `assets/poses/desk-pink-rim.webp` | — | `78d5f12d457f5697fcdf0794edb847fc2c9b73ff2fdada12bcf679945c8af9d9` |
+| `assets/poses/point-whiteboard.webp` | — | `7d24fe72f4466214c63b7392f1f5f03232da6ec4ea7423f4637c85ce71f96dd8` |
+| `assets/poses/desk-yellow-rim.webp` | — | `820e6c363fcf16e303d5758497fbdef776d885857d3b5977f39e9cda71a5ed9b` |
+| `assets/poses/stand-bookshelf-rim.webp` | — | `823a1140e74a48783f43d3eae0828405036a0123b041c595d5e1bedc7ac7d4e6` |
+| `assets/poses/sofa.webp` | — | `8f51c257f31008dbc68254ecc63a787b7c604a2780397be11fa052ed9a5955d0` |
+| `assets/poses/desk-grey-rim.webp` | — | `9a448a18fb5d467e69450e43a59851474cdb4d5ab76c7b2b8202bfbec0f408a5` |
+| `assets/poses/point-board-mask.webp` | — | `aa5bf36a1f15933840145345ee9b380ee0f5f771dbc2e53a2351627cd6bd6745` |
+| `assets/poses/desk-pink-mask.webp` | — | `ac0398cfe27ded5bfa1aba58493aabeb82720e0e2161c134958821b34f8db41b` |
+| `assets/poses/desk-blue-rim.webp` | — | `aeba48232cc28c870202d13bf6531a74496d6be3bf456215cebaf6275b7d0328` |
+| `assets/poses/point-board.webp` | — | `b469bf113123ced118adb02a6c4662dd78fb4946234be179b7e3b5d383d70d69` |
+| `assets/poses/stand-bookshelf-mask.webp` | — | `b4a2e3cb1c378f19ac335b034d16ac2b019316f4c14ae20a6b562b4e7bb693a8` |
+| `assets/poses/desk-yellow.webp` | — | `bea75ea82e3f995c4ca0c1ce38a9b47a8a9b27c1c7b15a97e3b62c49b9c4af56` |
+| `assets/poses/desk-mint-mask.webp` | — | `c1ea55a0ff6321dac5419c504d6cddcc5a80d062453563b1f851735efc43a4be` |
+| `assets/poses/meta.json` | — | `c5558fc5434533f7e24129389976ae12751fb9a0800163a5ad33c581cac8b0d5` |
+| `assets/poses/sofa-mask.webp` | — | `c55a6e20378802460a29478c68ddf51abd6342b2340cfb3805d48531d87b9d8a` |
+| `assets/poses/desk-grey-mask.webp` | — | `d2bbadda8810366d1d07930f1d01d1ca807adc38c8130919a981a5d22208aad1` |
+| `assets/poses/sofa-rim.webp` | — | `d59711cbda87590c4e98c59eecee9b902f8331b3251a15e878195f6f8f38dad6` |
+| `assets/poses/desk-lavender-rim.webp` | — | `d5b816889855608255a87339d1a5a2b04169aeb5254324f6450b4e644ee80b6f` |
+| `assets/poses/point-board-rim.webp` | — | `d603aedcc7f7e8e34bcbcd305e06be19ca032a41ebfd5bd404a32b0112b593aa` |
+| `assets/poses/desk-blue-mask.webp` | — | `eb3488a3a477c26e23c1fd700fe8ac7e2fdd014a64e5c6c7a8189112ac98abb2` |
+| `assets/poses/desk-mint-rim.webp` | — | `efdb3ddfe799a2f6981a13825b51bc13679f78c1dae317fc279857ece0447d11` |
+| `assets/poses/desk-lavender.webp` | — | `f1b6901b5dd8ad7b637ec7d0dcb91939f9571b5faaf8241b6020913419e5d17a` |
 
 - `room.webp`는 캐릭터가 이미 박힌 원본 3D 장면입니다. 캐릭터를 분리하거나
   스프라이트로 만들지 않습니다.
@@ -417,10 +416,10 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | 피쿠리 | 피쿠리 \| Pickle | `#8AB090` / 링 `#58B368` | 가운데 책상에 앉음 |
 | 지피티 | 지피티 \| GPT | `#B09BBC` / 링 `#10A37F` | 같은 마스터 셰입, 뒤쪽 책상 줄 가운데에 앉음 |
 | 힉필이 | 힉필이 \| Higgsfield | `#CB8F90` | 핑크, 뒤쪽 책상 줄 오른쪽 끝에 앉음 |
-| 피그 | 피그 \| Figma | `#8AB090` / 링 `#F24E1E` | 오른쪽 디자인 보드 앞에 서서 가리킴 |
+| 피그 | 피그 \| Figma | `#788E6A` / 링 `#F24E1E` | 오른쪽 디자인 보드 앞에 서서 가리킴 |
 | 노셔니 | 노셔니 \| Notion | `#96877A` | 다크 그레이, 앞쪽 가운데 책상에 앉음 |
 | 혜진 | 혜진 \| BYHJ | `#D1BCA5` | 크림, 오른쪽 소파에 앉아 노트북 |
-| (라벨 없음) | — | 크림 `#D9CAB7` | 왼쪽 책장 옆에 서 있음. 그대로 유지, 라벨 붙이지 않음 |
+| (라벨 없음) | — | 크림 `#D1BBA4` | 왼쪽 책장 옆에 서 있음. 그대로 유지, 라벨 붙이지 않음 |
 
 ### 3. 디자인 토큰 (그대로 복사)
 
