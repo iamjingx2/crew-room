@@ -1,0 +1,212 @@
+{
+ "stand-bookshelf": {
+  "bbox": [
+   281,
+   526,
+   435,
+   696
+  ],
+  "area": 18346,
+  "coreArea": 16851,
+  "rimPx": 1495,
+  "rimBodyPx": 1362,
+  "shadowPx": 649,
+  "refLum": 0.748,
+  "meanColor": "#C7B49E",
+  "spriteBox": [
+   265,
+   510,
+   451,
+   712
+  ]
+ },
+ "point-whiteboard": {
+  "bbox": [
+   595,
+   392,
+   718,
+   554
+  ],
+  "area": 12061,
+  "coreArea": 10809,
+  "rimPx": 1252,
+  "rimBodyPx": 181,
+  "shadowPx": 1051,
+  "refLum": 0.457,
+  "meanColor": "#B16546",
+  "spriteBox": [
+   579,
+   376,
+   734,
+   570
+  ]
+ },
+ "desk-blue": {
+  "bbox": [
+   808,
+   371,
+   924,
+   508
+  ],
+  "area": 8466,
+  "coreArea": 7307,
+  "rimPx": 1159,
+  "rimBodyPx": 66,
+  "shadowPx": 809,
+  "refLum": 0.352,
+  "meanColor": "#34609F",
+  "spriteBox": [
+   792,
+   355,
+   940,
+   524
+  ]
+ },
+ "desk-lavender": {
+  "bbox": [
+   975,
+   432,
+   1086,
+   554
+  ],
+  "area": 6291,
+  "coreArea": 5465,
+  "rimPx": 826,
+  "rimBodyPx": 162,
+  "shadowPx": 359,
+  "refLum": 0.641,
+  "meanColor": "#B49FBF",
+  "spriteBox": [
+   959,
+   416,
+   1102,
+   570
+  ]
+ },
+ "desk-pink": {
+  "bbox": [
+   1172,
+   491,
+   1290,
+   633
+  ],
+  "area": 7705,
+  "coreArea": 6965,
+  "rimPx": 740,
+  "rimBodyPx": 356,
+  "shadowPx": 604,
+  "refLum": 0.619,
+  "meanColor": "#CF9593",
+  "spriteBox": [
+   1156,
+   475,
+   1306,
+   649
+  ]
+ },
+ "desk-yellow": {
+  "bbox": [
+   502,
+   585,
+   593,
+   698
+  ],
+  "area": 7636,
+  "coreArea": 7147,
+  "rimPx": 570,
+  "rimBodyPx": 248,
+  "shadowPx": 328,
+  "refLum": 0.773,
+  "meanColor": "#E6C372",
+  "spriteBox": [
+   486,
+   569,
+   609,
+   714
+  ]
+ },
+ "desk-mint": {
+  "bbox": [
+   743,
+   544,
+   855,
+   674
+  ],
+  "area": 7250,
+  "coreArea": 6394,
+  "rimPx": 856,
+  "rimBodyPx": 189,
+  "shadowPx": 223,
+  "refLum": 0.649,
+  "meanColor": "#8CB091",
+  "spriteBox": [
+   727,
+   528,
+   871,
+   690
+  ]
+ },
+ "desk-grey": {
+  "bbox": [
+   974,
+   719,
+   1112,
+   878
+  ],
+  "area": 8135,
+  "coreArea": 7025,
+  "rimPx": 1491,
+  "rimBodyPx": 693,
+  "shadowPx": 399,
+  "refLum": 0.541,
+  "meanColor": "#98897D",
+  "spriteBox": [
+   958,
+   703,
+   1128,
+   894
+  ]
+ },
+ "point-board": {
+  "bbox": [
+   1444,
+   539,
+   1576,
+   710
+  ],
+  "area": 13697,
+  "coreArea": 12161,
+  "rimPx": 1536,
+  "rimBodyPx": 583,
+  "shadowPx": 1152,
+  "refLum": 0.53,
+  "meanColor": "#809471",
+  "spriteBox": [
+   1428,
+   523,
+   1592,
+   726
+  ]
+ },
+ "sofa": {
+  "bbox": [
+   1528,
+   649,
+   1663,
+   795
+  ],
+  "area": 12160,
+  "coreArea": 9559,
+  "rimPx": 956,
+  "rimBodyPx": 435,
+  "shadowPx": 206,
+  "refLum": 0.756,
+  "meanColor": "#D4C0A7",
+  "spriteBox": [
+   1512,
+   633,
+   1679,
+   811
+  ]
+ }
+}
