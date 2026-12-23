@@ -20,9 +20,10 @@ asset files in this repository **byte for byte**:
 - `assets/room.webp` — the reference scene, for overlay verification
 - `assets/crew/*.webp` — the reference crew thumbnails
 
-Never regenerate, redraw, recolor, or crop them. If the asset files are
-missing, stop and ask for them instead of drawing substitutes. The
-`DESIGN.public.md` spec lists a SHA-256 for every asset so you can verify
+Never regenerate, redraw, or crop them. The only recolor allowed is the
+body-mask area of a pose sprite, preserving luminance and rim shading. If
+the asset files are missing, stop and ask for the whole repository instead
+of drawing substitutes. The `DESIGN.public.md` spec lists a SHA-256 for every asset so you can verify
 you have the exact files.
 
 ## What is inside

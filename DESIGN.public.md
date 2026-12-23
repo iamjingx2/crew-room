@@ -13,7 +13,7 @@
 
 | | |
 |---|---|
-| Version | 1.4 (2026-12-23: measured pastel colors, slot poses, corrected asset paths) |
+| Version | 1.5 (2026-12-23: whole-repository distribution, slot-pose layer map, implementation prompt and checklist aligned) |
 | Format | Design tokens + component rules (plain text, tool-agnostic) |
 | License | CC BY 4.0, attribution to **Made by. HYEJIN** required (see [License](#license)) |
 
@@ -219,10 +219,12 @@ the assets, not from describing them better.
 
 1. **Never regenerate the room or the characters.** Use the canonical asset
    files that ship with this document (`assets/room.webp`,
-   `assets/crew/*.webp`) byte for byte. Do not redraw, recolor, crop
-   differently, or "improve" them. The one exception is a *new* staff
-   member beyond the shipped thumbnails: recolor the base character to the
-   assigned palette color (eyes unchanged), same shape.
+   `assets/room-empty.webp`, `assets/poses/*.webp`,
+   `assets/poses/meta.json`, `assets/crew/*.webp`) byte for byte. Do not
+   redraw, crop differently, or "improve" them. The one recolor exception is
+   a character layer: recolor only the body-mask area of the slot's pose
+   sprite to the assigned palette color, preserving luminance, eyes,
+   highlights, rim shading, and the contact shadow.
 2. **UI is code, scene is image.** Labels, chips, prompt box, and menus are
    real UI layered over the fixed image, using the tokens above with no
    substitutions.
@@ -233,15 +235,18 @@ the assets, not from describing them better.
    must coincide. "Similar" is a failed build.
 5. If the canonical assets are not available, say so and stop — a
    regenerated scene is a different design, however close it looks. Never
-   hand out this md file alone; it travels with the `assets/` folder.
+   hand out this md file alone. Download or clone the whole repository
+   (https://github.com/iamjingx2/crew-room) so this file travels with the
+   complete `assets/` folder.
 
 The scene is two layers: `assets/room-empty.webp` (the room with no
-characters) plus one character layer per staff member, using the pose
-assets in `assets/` recolored to the member's palette color. That is
+characters) plus one character layer per staff member, using the slot pose
+assets in `assets/poses/` recolored to the member's palette color. That is
 what makes the visible crew size flexible. `assets/room.webp` remains the
-reference scene for overlay verification. Layer characters use the front
-pose assets, so they face the viewer where the reference scene shows backs
-or sides; that is the accepted trade-off of the layer structure.
+reference scene for overlay verification and is shown unchanged for the
+reference crew configuration. Layer characters keep each slot's original
+pose (desk back/side, pointing, standing, sofa); never replace them with a
+front pose.
 
 ---
 
@@ -327,7 +332,7 @@ The font (Inter) is licensed separately under the SIL Open Font License.
    §2 팔레트 순서로, 자리는 §5 슬롯 순서로 배정합니다.
 6. 완성 후 아래 §9 체크리스트로 원본 스크린샷과 대조해 검증합니다.
 7. **장면은 두 레이어입니다.** 캐릭터 없는 빈 룸 `assets/room-empty.webp`
-   위에 직원별 캐릭터 레이어(`assets/` 포즈 스프라이트를 휘도 보존 재색상으로 교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
+   위에 직원별 캐릭터 레이어(`assets/poses/` 포즈 스프라이트를 휘도 보존 재색상으로 교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
    대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 슬롯별 원본
    자세(책상 앉기 뒷모습·옆모습, 가리키기, 서기, 소파 앉기)를 그대로
    쓰며, 정면 포즈로 바꾸지 않습니다.
@@ -381,10 +386,13 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 
 - `room.webp`는 캐릭터가 이미 박힌 원본 3D 장면입니다. 캐릭터를 분리하거나
   스프라이트로 만들지 않습니다.
-- 공개 배포본에서는 이 파일과 함께 배포되는 `assets/room.webp`와
-  `assets/crew/*.webp` 9개가 기준 에셋입니다. **md 파일만 단독으로 주지
-  말고 에셋 폴더와 함께 주세요.** 에셋 없이 md만 받으면 빌더는 중단하고
-  에셋을 요청해야 하며, 그게 1,000명이 똑같이 만드는 조건입니다.
+- 공개 배포본의 기준 에셋은 `assets/room.webp`,
+  `assets/room-empty.webp`, `assets/poses/` 전체(포즈·마스크·림·
+  `meta.json`), `assets/crew/*.webp` 9개입니다. **md 파일만 단독으로
+  주지 말고 저장소 전체(또는 이 파일+`assets/` 폴더 전체)를 주세요.**
+  저장소 주소는 https://github.com/iamjingx2/crew-room 입니다. 에셋 없이
+  md만 받으면 빌더는 중단하고 에셋을 요청해야 하며, 그게 1,000명이
+  똑같이 만드는 조건입니다.
   직원이 늘어나면 마스터 셰입은 그대로 두고 몸 색상만 교체해 추가합니다.
   인원수가 달라도 디자인은 같습니다. 위 9개는 기준 예시 구성의 썸네일이며
   직원수 상한이 아닙니다.
@@ -519,6 +527,32 @@ html, body { background: var(--bg); }
 오버플로 직원은 색상 교체한 마스터 셰입 캐릭터 에셋을 그 위치에 세우고
 말풍선은 같은 규칙으로 답니다. 13명을 넘는 배치는 아직 검증되지 않았습니다.
 
+**슬롯별 포즈 에셋 고정표** — 초대 순서대로 아래 슬롯을 배정합니다.
+레이어 모드에서는 `assets/room-empty.webp` 위에 각 포즈 스프라이트를
+`assets/poses/meta.json`의 `spriteBox`(2048×1152 원본 좌표
+`[left, top, right, bottom]`) 위치·크기 그대로 얹습니다. 몸통 재색상은
+같은 이름의 `-mask.webp`가 255인 영역에만 적용하고, 원본 휘도 비율을
+압축 없이 곱해 질감·음영을 유지한 뒤 `-rim.webp` 림 셰이딩을 곱합니다.
+눈·하이라이트·노트북·접지 그림자는 바꾸지 않습니다.
+
+| 초대 순서 슬롯 | 포즈 에셋 |
+|---|---|
+| 1 | `assets/poses/desk-blue.webp` |
+| 2 | `assets/poses/point-whiteboard.webp` |
+| 3 | `assets/poses/desk-lavender.webp` |
+| 4 | `assets/poses/desk-yellow.webp` |
+| 5 | `assets/poses/desk-mint.webp` |
+| 6 | `assets/poses/desk-pink.webp` |
+| 7 | `assets/poses/point-board.webp` |
+| 8 | `assets/poses/desk-grey.webp` |
+| 대표(고정) | `assets/poses/sofa.webp` |
+| 책장 옆 크림(고정, 라벨 없음) | `assets/poses/stand-bookshelf.webp` |
+| 오버플로 | `assets/poses/point-board.webp`를 오버플로 좌표에 세우고, 짝수 번째 오버플로 직원은 좌우 반전합니다 |
+
+기본 기준 구성(위 8슬롯+대표+책장 옆 크림)에서는 레이어 합성 대신
+`assets/room.webp` 원본 장면을 그대로 표시합니다. 초대·제거로 구성이
+바뀌면 빈 룸+레이어로 전환합니다.
+
 ### 6. 헤더·타이틀·입력창 (문구까지 고정)
 
 - 헤더 1행: 왼쪽 BYHJ 로고(높이 22px), 오른쪽에 순서대로
@@ -558,13 +592,20 @@ AI Office를 만들어줘. 디자인은 첨부한 DESIGN.md의 "고정 규격(Ca
 똑같은 디자인이 나오는 거야.
 
 [캐릭터·장면 — 가장 중요]
-- 첨부한 assets/room.webp(2048×1152)와 assets/crew/*.webp 9개를 바이트 그대로
-  복사해서 써줘. SHA-256이 규격 표와 같은지 확인해줘.
-- 캐릭터와 사무실 장면을 새로 생성하거나, SVG/CSS로 그리거나, 리컬러하거나,
-  크롭하지 마. 평면 일러스트, 바이저 블롭, 직원마다 다른 셰입을 만드는 것은
-  전부 금지야. 전원 같은 마스터 셰입이고 구분은 몸 색상만이야. 캐릭터 idle 움직임도 넣지 마.
+- 저장소 전체에서 assets/room.webp, assets/room-empty.webp,
+  assets/poses/ 전체(포즈·마스크·림·meta.json), assets/crew/*.webp 9개를
+  바이트 그대로 복사해서 써줘. SHA-256이 규격 표와 같은지 확인해줘.
+- 기본 기준 구성에서는 assets/room.webp 원본 장면을 그대로 표시해줘.
+  초대·제거로 구성이 바뀌면 assets/room-empty.webp 위에 규격의
+  슬롯별 포즈 에셋 고정표와 meta.json spriteBox 좌표대로 캐릭터 레이어를
+  얹어줘. 오버플로는 point-board 포즈를 쓰고 짝수 번째는 좌우 반전해줘.
+- 캐릭터와 사무실 장면을 새로 생성하거나, SVG/CSS로 그리거나, 크롭하지 마.
+  재색상은 포즈 스프라이트의 -mask 영역에만, 휘도 비율과 -rim 셰이딩을
+  유지해서 몸 색상만 바꿔줘. 평면 일러스트, 바이저 블롭, 정면 포즈로
+  교체, 직원마다 다른 셰입은 전부 금지야. 전원 같은 마스터 셰입이고
+  구분은 몸 색상만이야. 캐릭터 idle 움직임도 넣지 마.
 - 에셋 파일이 없거나 해시가 다르면, 임의로 만들지 말고 중단하고 나에게
-  에셋을 달라고 요청해줘.
+  저장소 전체를 달라고 요청해줘. md만으로는 만들지 마.
 
 [장면 배치]
 - 배경 #EDEBE7 단색 레이어 위에 16:9 룸 이미지 박스를 cover로 깔아줘
@@ -665,7 +706,8 @@ watermark, different shape per character, chibi human, robot
 
 ### 9. 검증 체크리스트 (완성 후 원본과 대조)
 
-- [ ] `room.webp`·크루 9개 파일의 SHA-256이 §1 표와 같다
+- [ ] `room.webp`·`room-empty.webp`·`poses/` 전체·크루 9개 파일의 SHA-256이 §1 표와 같다
+- [ ] 기본 구성은 원본 장면 그대로이고, 초대·제거 시 빈 룸+슬롯별 포즈 레이어로 전환되며 정면 포즈로 바뀌지 않는다
 - [ ] 배경 `#EDEBE7`, 룸 가장자리에 네모 이음새가 없다
 - [ ] 기준 장면 캐릭터(예시 직원 + 혜진 + 책장 옆 크림 무라벨)의 셰입·색·위치가 §2 표와 같고, 직원수는 초대한 AI 수와 같다
 - [ ] 말풍선 수가 직원수와 같고, 표기 `이름 | 서비스명`, 상태 점, bob 모션, 좌표가 §5 슬롯 규칙과 같다
