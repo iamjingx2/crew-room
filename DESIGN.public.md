@@ -346,27 +346,37 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | `assets/crew/figma.webp` | 192×317 | `63ad87fa46d1cd40288f5b55085607ecd85f2453216b0bb84f32a65c79e4772b` |
 | `assets/crew/notion.webp` | 260×315 | `910cc93f542293364314dcb473f995a9e042ca443b794f23b9e210e429904ac1` |
 | `assets/room-empty.webp` | 2048×1152 | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
-| `assets/poses/poses/desk-lavender.webp` | — | `230993eda3437c1d3188e586a097cad5b2142a0474a032d9b12f4fc75e50be25` |
-| `assets/poses/poses/desk-grey-mask.webp` | — | `29c6cace0e1eddc3a6099b00832120f1096c79d1f966067a2c94e676289d1525` |
-| `assets/poses/poses/sofa-mask.webp` | — | `353c9de43a7ac31808df33d955d91e28f3b1b90ee04281d632135968cea94c6e` |
-| `assets/poses/poses/desk-yellow-mask.webp` | — | `4cc352fb514bbba9fe6baedf06b7e74002614ec9c500880ec7a2cac88dccdb3e` |
-| `assets/poses/poses/desk-lavender-mask.webp` | — | `594422094f36de7205e4a2bc4108da7250e95bb305fa8b5338924dc2812a2c86` |
-| `assets/poses/poses/desk-pink-mask.webp` | — | `64793d4704be151b16209289d3348ba188c25fa24076633a17f95b7bff75dc37` |
-| `assets/poses/poses/point-board-mask.webp` | — | `68a089751b742318e79dd522a2bb387f3326c5e9c2f226ca509b2c7f40387335` |
-| `assets/poses/poses/meta.json` | — | `7a5073a6fdfc8f9aa75427ec83dc71e17114626fe7d585d154316f24e0fb2b84` |
-| `assets/poses/poses/stand-bookshelf.webp` | — | `7ff98c370419cc57d35d233b1ce468094c94669238a6ccc97830bb95c472d719` |
-| `assets/poses/poses/desk-yellow.webp` | — | `8ed970f7fea50d2278a3eaaae9cc34a3cc579972e110327524a685dbc66c39d2` |
-| `assets/poses/poses/desk-mint-mask.webp` | — | `9dc3ce57b5598dcacd6bc9b0cd135836a2e5df8e0597a4ca8d1226072667227c` |
-| `assets/poses/poses/stand-bookshelf-mask.webp` | — | `9e3355d147b16049f039e4dddcf26d96dce6db7265e1090707266267138203be` |
-| `assets/poses/poses/desk-grey.webp` | — | `ab2bb54a9091cd88af7b9096d6c5d575b0b5c65ca45d304d6750aaf967153407` |
-| `assets/poses/poses/point-whiteboard-mask.webp` | — | `cdf25ae1f154bcd6edd3880958a6cf46070f0498c6fd57f9a0697f54cb7998bc` |
-| `assets/poses/poses/desk-pink.webp` | — | `cf804576bb14a904d37d0b171e64b44f573c71f3a53f8f692e07c9eef9f62e8c` |
-| `assets/poses/poses/desk-mint.webp` | — | `d0f5d27bc168179d19fdca4f9f74d32ba90bba93a188d3a3292012a27f4c85b7` |
-| `assets/poses/poses/desk-blue-mask.webp` | — | `d1da4912f184d6414b044cef9103e819391863b3c7d29f8d953c0aa575afe6ab` |
-| `assets/poses/poses/point-whiteboard.webp` | — | `d3022ad525344fdaf4c60c6c51c311e1383148a4dc125c9f92a58aa5a73b31f7` |
-| `assets/poses/poses/sofa.webp` | — | `d952a42f58f76b0d88750b298c13cdc2b873474ccec0a4700f0a22a9f8b66942` |
-| `assets/poses/poses/point-board.webp` | — | `dc1785743cccdd90cac0027b57ce276a5b2283be95917033bc0a667f51b3591b` |
-| `assets/poses/poses/desk-blue.webp` | — | `ecb3c433b14ec0754b00ad2393fb4e4ae49e3d6531ac08268fd380690ed6f652` |
+| `assets/poses/poses/desk-yellow-mask.webp` | — | `0b2c5ece2210b0e9a2882c823e3238cf31d26e52a4fec020473be5fd4e881dfc` |
+| `assets/poses/poses/stand-bookshelf.webp` | — | `2b4598a8488bebd490adad57dbc8fadc668041941e388aa6c323a0a851628d7b` |
+| `assets/poses/poses/point-whiteboard-rim.webp` | — | `2c406594c7f889b74fc3910926b27be6aff1eb4f8c1ca4ba817b545f31c13391` |
+| `assets/poses/poses/desk-blue.webp` | — | `3244f00c6b0108a9b13e10b4fdf0b771a3899b8053cfe4ff4d298a80768d215b` |
+| `assets/poses/poses/desk-mint.webp` | — | `4b6cfd7003db658e1a28894b3dedb78b207e5ff40e9ab824c78c02e014401ec6` |
+| `assets/poses/poses/desk-grey.webp` | — | `4f43231189042a10c0c5b7f085f7b57d7a78917a5a0d64df144771fe9eb9c209` |
+| `assets/poses/poses/point-whiteboard-mask.webp` | — | `546f9de587ef4fa6d8a612f288dc8be95146506d612583d6f2744c2e6f0c1c3f` |
+| `assets/poses/poses/desk-lavender-mask.webp` | — | `55e3b3050fe0076fbb35e269c985a9d732aa3ead99c4ecf1cc5ba15f843a1431` |
+| `assets/poses/poses/desk-pink.webp` | — | `5a7e93fdcd672c3c962bfba6e133f34e5491140aec11ae6b9b43eaabd71aaa65` |
+| `assets/poses/poses/desk-pink-rim.webp` | — | `78d5f12d457f5697fcdf0794edb847fc2c9b73ff2fdada12bcf679945c8af9d9` |
+| `assets/poses/poses/point-whiteboard.webp` | — | `7d24fe72f4466214c63b7392f1f5f03232da6ec4ea7423f4637c85ce71f96dd8` |
+| `assets/poses/poses/desk-yellow-rim.webp` | — | `820e6c363fcf16e303d5758497fbdef776d885857d3b5977f39e9cda71a5ed9b` |
+| `assets/poses/poses/stand-bookshelf-rim.webp` | — | `823a1140e74a48783f43d3eae0828405036a0123b041c595d5e1bedc7ac7d4e6` |
+| `assets/poses/poses/sofa.webp` | — | `8f51c257f31008dbc68254ecc63a787b7c604a2780397be11fa052ed9a5955d0` |
+| `assets/poses/poses/desk-grey-rim.webp` | — | `9a448a18fb5d467e69450e43a59851474cdb4d5ab76c7b2b8202bfbec0f408a5` |
+| `assets/poses/poses/point-board-mask.webp` | — | `aa5bf36a1f15933840145345ee9b380ee0f5f771dbc2e53a2351627cd6bd6745` |
+| `assets/poses/poses/desk-pink-mask.webp` | — | `ac0398cfe27ded5bfa1aba58493aabeb82720e0e2161c134958821b34f8db41b` |
+| `assets/poses/poses/desk-blue-rim.webp` | — | `aeba48232cc28c870202d13bf6531a74496d6be3bf456215cebaf6275b7d0328` |
+| `assets/poses/poses/point-board.webp` | — | `b469bf113123ced118adb02a6c4662dd78fb4946234be179b7e3b5d383d70d69` |
+| `assets/poses/poses/stand-bookshelf-mask.webp` | — | `b4a2e3cb1c378f19ac335b034d16ac2b019316f4c14ae20a6b562b4e7bb693a8` |
+| `assets/poses/poses/desk-yellow.webp` | — | `bea75ea82e3f995c4ca0c1ce38a9b47a8a9b27c1c7b15a97e3b62c49b9c4af56` |
+| `assets/poses/poses/desk-mint-mask.webp` | — | `c1ea55a0ff6321dac5419c504d6cddcc5a80d062453563b1f851735efc43a4be` |
+| `assets/poses/poses/meta.json` | — | `c5558fc5434533f7e24129389976ae12751fb9a0800163a5ad33c581cac8b0d5` |
+| `assets/poses/poses/sofa-mask.webp` | — | `c55a6e20378802460a29478c68ddf51abd6342b2340cfb3805d48531d87b9d8a` |
+| `assets/poses/poses/desk-grey-mask.webp` | — | `d2bbadda8810366d1d07930f1d01d1ca807adc38c8130919a981a5d22208aad1` |
+| `assets/poses/poses/sofa-rim.webp` | — | `d59711cbda87590c4e98c59eecee9b902f8331b3251a15e878195f6f8f38dad6` |
+| `assets/poses/poses/desk-lavender-rim.webp` | — | `d5b816889855608255a87339d1a5a2b04169aeb5254324f6450b4e644ee80b6f` |
+| `assets/poses/poses/point-board-rim.webp` | — | `d603aedcc7f7e8e34bcbcd305e06be19ca032a41ebfd5bd404a32b0112b593aa` |
+| `assets/poses/poses/desk-blue-mask.webp` | — | `eb3488a3a477c26e23c1fd700fe8ac7e2fdd014a64e5c6c7a8189112ac98abb2` |
+| `assets/poses/poses/desk-mint-rim.webp` | — | `efdb3ddfe799a2f6981a13825b51bc13679f78c1dae317fc279857ece0447d11` |
+| `assets/poses/poses/desk-lavender.webp` | — | `f1b6901b5dd8ad7b637ec7d0dcb91939f9571b5faaf8241b6020913419e5d17a` |
 | `assets/room-empty.webp` | — | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 | `assets/room-empty.webp` | 175832 bytes | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 
@@ -393,7 +403,8 @@ The font (Inter) is licensed separately under the SIL Open Font License.
   초대한 AI 수만큼 유동적입니다. 아래 표는 슬롯 배정 순서와 색상 예시입니다. 몸통색은 원본 장면 색이
   기준이며, 링 색상과 다를 수 있습니다. 캐릭터 레이어에는 몸통색을 씁니다. 포즈는 슬롯별 원본 자세(책상 앉기
   뒷모습·옆모습, 가리키기, 서기, 소파 앉기)를 따르고, 재색상은 휘도를
-  유지해 펠트 질감·음영을 살립니다. 정면 단색 캐릭터로 바꾸지 마세요.
+  유지해 펠트 질감·음영을 살립니다. 정면 단색 캐릭터로 바꾸지 마세요. 외곽 림 셰이딩 맵(`*-rim.webp`)을
+  재색상 결과에 곱해 원본 외곽 음영을 유지하세요. 검은 테두리는 금지입니다.
 
 | 슬롯 순서 예시 직원 | 말풍선 표기 | 몸통색(원본 장면 기준) / 링 색상 | 셰입·위치 (이미지 안) |
 |---|---|---|---|
