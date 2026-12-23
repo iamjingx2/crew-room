@@ -52,9 +52,9 @@ mouths or noses, no accessories.
   the base character (keep the eyes and highlights unchanged), never by
   regenerating the character with an image model.
 - Assign body colors in this fixed palette order, skipping colors already in
-  use: cobalt `#2D5BC1`, terracotta `#CB7045`, amber `#E2A93B`, green
-  `#5FB58A`, lavender `#B0A8D8`, pink `#E57BA5`, dark gray `#3B3B45`,
-  cream `#E3D5BE`, then repeat the palette with a lighter tint of each.
+  use: cobalt `#3161A6`, terracotta `#B56645`, amber `#E9C372`, green
+  `#8AB090`, lavender `#B09BBC`, pink `#CB8F90`, dark gray `#96877A`,
+  cream `#D1BCA5`, then repeat the palette with a lighter tint of each.
 - Each member gets a station slot. Slots are filled in the fixed order of
   the coordinate table in the canonical spec (§5); members beyond the table
   use the overflow slots defined there.
@@ -403,20 +403,23 @@ The font (Inter) is licensed separately under the SIL Open Font License.
   초대한 AI 수만큼 유동적입니다. 아래 표는 슬롯 배정 순서와 색상 예시입니다. 몸통색은 원본 장면 색이
   기준이며, 링 색상과 다를 수 있습니다. 캐릭터 레이어에는 몸통색을 씁니다. 포즈는 슬롯별 원본 자세(책상 앉기
   뒷모습·옆모습, 가리키기, 서기, 소파 앉기)를 따르고, 재색상은 휘도를
-  유지해 펠트 질감·음영을 살립니다. 정면 단색 캐릭터로 바꾸지 마세요. 외곽 림 셰이딩 맵(`*-rim.webp`)을
+  유지해 펠트 질감·음영을 살립니다. 정면 단색 캐릭터로 바꾸지 마세요. 기본 직원 구성에서는 원본 장면
+  (`assets/room.webp`)을 그대로 표시해 원본과 픽셀 단위로 같게 하고,
+  초대·제거로 구성이 바뀔 때만 빈 룸+레이어로 전환하세요. 몸통색은
+  원본에서 실측한 파스텔 값을 쓰고 원색 팔레트를 쓰지 마세요. 외곽 림 셰이딩 맵(`*-rim.webp`)을
   재색상 결과에 곱해 원본 외곽 음영을 유지하세요. 검은 테두리는 금지입니다.
 
 | 슬롯 순서 예시 직원 | 말풍선 표기 | 몸통색(원본 장면 기준) / 링 색상 | 셰입·위치 (이미지 안) |
 |---|---|---|---|
-| 똑또기 | 똑또기 \| Muse | 코발트 `#2D5BC1` / 링 `#0082FB` | 같은 마스터 셰입, 뒤쪽 책상 줄 왼쪽에 앉음 |
-| 클로디 | 클로디 \| Claude | `#CB7045` | 같은 마스터 셰입, 화이트보드 앞에 서서 가리킴 |
-| 젬미니 | 젬미니 \| Gemini | 앰버 `#E2A93B` / 링 `#9B72CB` | 앞쪽 왼쪽 책상에 앉음 |
-| 피쿠리 | 피쿠리 \| Pickle | 그린 `#5FB58A` / 링 `#58B368` | 가운데 책상에 앉음 |
-| 지피티 | 지피티 \| GPT | 라벤더 `#B0A8D8` / 링 `#10A37F` | 같은 마스터 셰입, 뒤쪽 책상 줄 가운데에 앉음 |
-| 힉필이 | 힉필이 \| Higgsfield | `#E57BA5` | 핑크, 뒤쪽 책상 줄 오른쪽 끝에 앉음 |
-| 피그 | 피그 \| Figma | 그린 `#5FB58A` / 링 `#F24E1E` | 오른쪽 디자인 보드 앞에 서서 가리킴 |
-| 노셔니 | 노셔니 \| Notion | `#3B3B45` | 다크 그레이, 앞쪽 가운데 책상에 앉음 |
-| 혜진 | 혜진 \| BYHJ | `#E3D5BE` | 크림, 오른쪽 소파에 앉아 노트북 |
+| 똑또기 | 똑또기 \| Muse | `#3161A6` / 링 `#0082FB` | 같은 마스터 셰입, 뒤쪽 책상 줄 왼쪽에 앉음 |
+| 클로디 | 클로디 \| Claude | `#B56645` | 같은 마스터 셰입, 화이트보드 앞에 서서 가리킴 |
+| 젬미니 | 젬미니 \| Gemini | `#E9C372` / 링 `#9B72CB` | 앞쪽 왼쪽 책상에 앉음 |
+| 피쿠리 | 피쿠리 \| Pickle | `#8AB090` / 링 `#58B368` | 가운데 책상에 앉음 |
+| 지피티 | 지피티 \| GPT | `#B09BBC` / 링 `#10A37F` | 같은 마스터 셰입, 뒤쪽 책상 줄 가운데에 앉음 |
+| 힉필이 | 힉필이 \| Higgsfield | `#CB8F90` | 핑크, 뒤쪽 책상 줄 오른쪽 끝에 앉음 |
+| 피그 | 피그 \| Figma | `#8AB090` / 링 `#F24E1E` | 오른쪽 디자인 보드 앞에 서서 가리킴 |
+| 노셔니 | 노셔니 \| Notion | `#96877A` | 다크 그레이, 앞쪽 가운데 책상에 앉음 |
+| 혜진 | 혜진 \| BYHJ | `#D1BCA5` | 크림, 오른쪽 소파에 앉아 노트북 |
 | (라벨 없음) | — | 크림 `#D9CAB7` | 왼쪽 책장 옆에 서 있음. 그대로 유지, 라벨 붙이지 않음 |
 
 ### 3. 디자인 토큰 (그대로 복사)
