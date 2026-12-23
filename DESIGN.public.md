@@ -236,7 +236,7 @@ the assets, not from describing them better.
 
 The scene is two layers: `assets/room-empty.webp` (the room with no
 characters) plus one character layer per staff member, using the pose
-assets in `assets/poses/` recolored to the member's palette color. That is
+assets in `assets/` recolored to the member's palette color. That is
 what makes the visible crew size flexible. `assets/room.webp` remains the
 reference scene for overlay verification. Layer characters use the front
 pose assets, so they face the viewer where the reference scene shows backs
@@ -326,7 +326,7 @@ The font (Inter) is licensed separately under the SIL Open Font License.
    §2 팔레트 순서로, 자리는 §5 슬롯 순서로 배정합니다.
 6. 완성 후 아래 §9 체크리스트로 원본 스크린샷과 대조해 검증합니다.
 7. **장면은 두 레이어입니다.** 캐릭터 없는 빈 룸 `assets/room-empty.webp`
-   위에 직원별 캐릭터 레이어(`assets/poses/` 포즈 에셋을 팔레트 색상으로
+   위에 직원별 캐릭터 레이어(`assets/` 마스터 셰입 에셋을 팔레트 색상으로
    교체)를 얹습니다. 그래서 보이는 직원수도 유동적입니다. `room.webp`는
    대조 검증용 기준 장면으로 유지합니다. 레이어 캐릭터는 정면 포즈라
    기준 장면의 뒷모습·옆모습과 방향이 다를 수 있으며, 이는 레이어
@@ -347,33 +347,25 @@ The font (Inter) is licensed separately under the SIL Open Font License.
 | `assets/crew/figma.webp` | 192×317 | `63ad87fa46d1cd40288f5b55085607ecd85f2453216b0bb84f32a65c79e4772b` |
 | `assets/crew/notion.webp` | 260×315 | `910cc93f542293364314dcb473f995a9e042ca443b794f23b9e210e429904ac1` |
 | `assets/room-empty.webp` | 2048×1152 | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
-| `assets/poses/pose-desk-amber.webp` | 21146 bytes | `611bbdd00a9e341f8355b7b7d2585fec5eb02d15f4b596f3b81496f5853a7569` |
-| `assets/poses/pose-desk-cobalt.webp` | 18080 bytes | `42a27fb616c812b3f9b1ee618858565abac3a3b689fb40fdc9c5acf04850767c` |
-| `assets/poses/pose-desk-cream.webp` | 19072 bytes | `f3bfa11af98a67fc22d4e21a0e2d975d813d0dac3efad2dec310562afb8927bf` |
-| `assets/poses/pose-desk-darkgray.webp` | 14396 bytes | `6c7e996fd9989e63e8fdbaac5adb185178f27f3cc9fdbb30511c2b2c9dd93f64` |
-| `assets/poses/pose-desk-green.webp` | 20498 bytes | `0faa7ffcd0abb455696fa4d65555545a0bf684121f350f6e93f02726c7085b47` |
-| `assets/poses/pose-desk-lavender.webp` | 19646 bytes | `141fbb9c91775e62c3f99b79b62b17a99853f89ecb499082e2aab60744b8f29e` |
-| `assets/poses/pose-desk-pink.webp` | 20736 bytes | `4653f7f6eb4aa0923073626bb8fd490f4a17fe813aa447a82431bf4c442559ab` |
-| `assets/poses/pose-desk-terracotta.webp` | 21046 bytes | `ccd1baac56854b0b3b0f758071f9797b8a996468b67ceefaed509e1e70967019` |
-| `assets/poses/pose-desk.webp` | 23412 bytes | `9828ce31e0740d73c86090e7e3d612a35e040aef1de350dcb9d80aacb6d8de16` |
-| `assets/poses/pose-point-amber.webp` | 14274 bytes | `eaf7603269ed4c466edd8f6b612e848b580f723ec622a46a223c8e1051b205f8` |
-| `assets/poses/pose-point-cobalt.webp` | 11870 bytes | `7987553e3df61ef192159f234689c9ec17f57906c5344a5bbd36e8a5ae85948f` |
-| `assets/poses/pose-point-cream.webp` | 12814 bytes | `08b66bd6c5a860e8e2e49380ce7bbd808f076dd75a6326e11974b057b3ab4bd5` |
-| `assets/poses/pose-point-darkgray.webp` | 8826 bytes | `e281b2ce41868fff574c90b271177fbe4f7f0f48ea980fd9239e51cbdc2a02f0` |
-| `assets/poses/pose-point-green.webp` | 12834 bytes | `577e0b38c73d0795ca9b54214b06f2f5960fc956418bee0b6ad2d7b54225a842` |
-| `assets/poses/pose-point-lavender.webp` | 12702 bytes | `0d62121e83853b4c15ec037aa9da70b0214a721935d0f77411109857a8ce2b25` |
-| `assets/poses/pose-point-pink.webp` | 13178 bytes | `8d15a0cf3757e864ed2d64382117cba4cf70f17d79f0205f46c6322d84fcb39d` |
-| `assets/poses/pose-point-terracotta.webp` | 13262 bytes | `5279c47a39c33cdba2bb4aeda34e3c453c4b2b97f6f5221b60a2d319282ad1d0` |
-| `assets/poses/pose-point.webp` | 14316 bytes | `2af321e82bfdc6196f2cc4b21ec52cce6972fe04a8aff696acc2cc9ba3c087a1` |
-| `assets/poses/pose-stand-amber.webp` | 9970 bytes | `9dc4a74b9e1f76a30f8e1320611e397294bbdf2241ec70ed46170f488a45cb48` |
-| `assets/poses/pose-stand-cobalt.webp` | 8806 bytes | `bdaf63be7a90c552de55689bcde2fd515690ff06f4189393d05e774fafe24c39` |
-| `assets/poses/pose-stand-cream.webp` | 9358 bytes | `f97c8a52d97559c89e4e6adb0be513a6164f5b5e6cd7c605bc9b1fa4cd740ebf` |
-| `assets/poses/pose-stand-darkgray.webp` | 6548 bytes | `c21f58ff826a2045b361920d4420254ab172d81df587e8b41b6838318a0235b0` |
-| `assets/poses/pose-stand-green.webp` | 8886 bytes | `dc1d9941e018e1d69a269f6b82c6619f555f55578714579b6a0931602bfaaa49` |
-| `assets/poses/pose-stand-lavender.webp` | 8700 bytes | `e2336a808e0c084e47d362cbe2d71ff6ccd8a1a7c6ca0a3bad58673fdb81bb18` |
-| `assets/poses/pose-stand-pink.webp` | 8952 bytes | `0ed230cfa35f9aa55b01b12d44f8c0b9e012516693b62544736ef6e43daaf278` |
-| `assets/poses/pose-stand-terracotta.webp` | 9422 bytes | `90f9af9e990ce703e6e05aa539938a58028bbbb30c5bdad90add264b8f4521e9` |
-| `assets/poses/pose-stand.webp` | 10680 bytes | `9518b05adb6d83ec4930a1b7bd3e3272041f513c82caa99c4581fbb867dd42f6` |
+| `assets/crew-clodi.webp` | — | `cddd645cb9a62d92aa1af55d918d8706dc87010eb5fcb7425d7d279f6267fd83` |
+| `assets/crew-figma.webp` | — | `78e6a1d6777fc03ee4e4a2a4cf1672b3186861ba2c7346cd66ca2852bf24cf8b` |
+| `assets/crew-higgsfield.webp` | — | `73fb41375be43820efb64123775bac4848085422cd5a4305973190ea2976267c` |
+| `assets/crew-hyejin.webp` | — | `60a1774cd4628c14ef6c8eb417c2bb9ff48a070916a5539a9e5ab3278f42ea7a` |
+| `assets/crew-jemini.webp` | — | `1df376c25ef01ab962ecba092a8c9e6c75d9833a702b04e5e4ec0f496ee25345` |
+| `assets/crew-jipiti.webp` | — | `c334b6fdb92910ebaff76a42567144f11119357865ad8bd628e1a89f72c3532e` |
+| `assets/crew-notion.webp` | — | `f370c2260867c7b9dadbee8500bbc0d3c3d15a59eef2b5a733e5fb223400773d` |
+| `assets/crew-pikuri.webp` | — | `78e6a1d6777fc03ee4e4a2a4cf1672b3186861ba2c7346cd66ca2852bf24cf8b` |
+| `assets/crew-ttottogi.webp` | — | `9d4cb02b4f50d823cd0543b62e7bc7bafc868ee6894deb8f50de86ee3641d7d2` |
+| `assets/master-shape.webp` | — | `9518b05adb6d83ec4930a1b7bd3e3272041f513c82caa99c4581fbb867dd42f6` |
+| `assets/palette-tint-1-7fa6e8.webp` | — | `df9c0c1436159e2498e4444a4e5b3e848000f0343681821d60ba45abe75550a7` |
+| `assets/palette-tint-2-e3a37f.webp` | — | `de75da2088278196deece28d5d58562d47ad6dad083ac0243bf8d198cb5b0620` |
+| `assets/palette-tint-3-f2cd7e.webp` | — | `b83348b45846fa59dc2a7b5c8fb62bf94b1f9ebd1b00136fd006615374322d9e` |
+| `assets/palette-tint-4-9ad3b5.webp` | — | `a2d10b0201baa6df4986f114cd9024c2ecaebc76bcfd82f8a35f51200bd03c29` |
+| `assets/palette-tint-5-d2cbea.webp` | — | `0009a639fa6b0275df4d7e95aafa7f5d45712e6af39cb17be3064b19afca10ae` |
+| `assets/palette-tint-6-f2aecb.webp` | — | `66efb172ad8409c8755aa7a0d39d5bb481b027b1d8ae763a078d74b4950bda6e` |
+| `assets/palette-tint-7-777784.webp` | — | `14779d055a67cdbfb4fd1b208d050954662b2d9426a39ae84e7370c7d5d63614` |
+| `assets/palette-tint-8-f1e6d2.webp` | — | `dc380a7d8e0a638602dac49bba8bd670b293a17ac56ea48b0cbfd00ea88ff0fc` |
+| `assets/room-empty.webp` | — | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 | `assets/room-empty.webp` | 175832 bytes | `24f6209a69892310494b585f2aa02cd7c4613b768fceef51505094751041a2d4` |
 
 - `room.webp`는 캐릭터가 이미 박힌 원본 3D 장면입니다. 캐릭터를 분리하거나
